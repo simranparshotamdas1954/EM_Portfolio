@@ -1,0 +1,25 @@
+h1{
+    color:rgba(236, 240, 241, 0.658);
+}
+p{
+    color:rgb(200, 207, 221)
+}
+h2{
+    color:#ce3c3c;
+}
+button{
+    color:rgb(3, 3, 3)
+}
+body{
+    background-color: rgb(110, 102, 81);
+    background-image: url("download.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+button{
+    background-color: #BBBAC6;
+}
+a {
+    text-decoration: none;
+}
